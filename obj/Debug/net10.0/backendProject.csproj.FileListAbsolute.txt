@@ -1,0 +1,14 @@
+/Users/mac/My_Project/backendProject/bin/Debug/net10.0/backendProject
+/Users/mac/My_Project/backendProject/bin/Debug/net10.0/backendProject.deps.json
+/Users/mac/My_Project/backendProject/bin/Debug/net10.0/backendProject.runtimeconfig.json
+/Users/mac/My_Project/backendProject/bin/Debug/net10.0/backendProject.dll
+/Users/mac/My_Project/backendProject/bin/Debug/net10.0/backendProject.pdb
+/Users/mac/My_Project/backendProject/obj/Debug/net10.0/backendProject.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mac/My_Project/backendProject/obj/Debug/net10.0/backendProject.AssemblyInfoInputs.cache
+/Users/mac/My_Project/backendProject/obj/Debug/net10.0/backendProject.AssemblyInfo.cs
+/Users/mac/My_Project/backendProject/obj/Debug/net10.0/backendProject.csproj.CoreCompileInputs.cache
+/Users/mac/My_Project/backendProject/obj/Debug/net10.0/backendProject.dll
+/Users/mac/My_Project/backendProject/obj/Debug/net10.0/refint/backendProject.dll
+/Users/mac/My_Project/backendProject/obj/Debug/net10.0/backendProject.pdb
+/Users/mac/My_Project/backendProject/obj/Debug/net10.0/backendProject.genruntimeconfig.cache
+/Users/mac/My_Project/backendProject/obj/Debug/net10.0/ref/backendProject.dll
